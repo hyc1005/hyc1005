@@ -71,8 +71,5 @@ Here are some ideas to get you started:
       </tr>
     </table>
   </div>
-  <!-- 底部致谢 -->
-  <p style="font-size: 12px; color: #888; margin-top: 20px; text-align: center;">
-    风格借鉴于 <a href="https://github.com/AndrewGrant" style="color: #00FFFF; text-decoration: none;">Andrew</a>
-  </p>
+
 </div>
